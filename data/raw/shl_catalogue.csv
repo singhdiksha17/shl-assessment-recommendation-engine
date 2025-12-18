@@ -1,0 +1,7 @@
+assessment_name,description,test_type,duration,job_level
+Numerical Reasoning Test,Measures numerical problem solving ability,Cognitive,30,Mid
+Verbal Reasoning Test,Assesses verbal comprehension and logic,Cognitive,25,Entry
+Inductive Reasoning Test,Evaluates pattern recognition skills,Cognitive,30,Mid
+OPQ Personality Questionnaire,Measures workplace personality traits,Personality,40,All
+Situational Judgment Test,Evaluates decision making in work scenarios,Behavioral,35,Senior
+
